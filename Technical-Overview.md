@@ -1,0 +1,80 @@
+##  Introduction
+Team Radio is an open source application for sharing and listening music in realtime like a live radio.
+The frontend is using ReactJS, Bootstrap 4, Webpack.
+
+## UI
+UI is based on template [CoreUI-React](https://github.com/mrholek/CoreUI-React/tree/master/React_Starter).
+![core-ui template](https://camo.githubusercontent.com/5a79024cc11367c4d41200097d85bfd8cf796ccd/68747470733a2f2f67656e6573697375692e636f6d2f696d672f62756e646c65322e706e67)
+## Authentication
+OAuth2 (Facebook, Google)
+JWT
+## Realtime technology
+Websocket (Maybe react-websocket)
+SSE (Server-Sent-Event)
+##  Folder Structure
+```
+team-radio/
+    README.md
+    node_modules/
+    package.json
+    webpack.config.js
+    env
+        ...
+    .env
+    public
+        img
+            …
+        index.html
+        favicon.ico
+    scss
+        …
+    src
+        Components
+            …Common Components
+        Containers
+            FullLayout
+        Models
+            User
+            Station
+            Setting
+        Helpers
+            …
+        Services
+            Http
+                User
+                Station
+                ...
+            Web Socket
+                Station
+                ...
+        Modules
+            User
+                Components
+                    Login
+                    Register
+                    ...
+                Actions
+                    ...
+                Reducers
+                    ...
+            Station
+                Components
+                    ...
+                Actions
+                    ...
+                Reducers
+                    ...
+        Pages
+            Login
+            Sign up
+            Home
+            Station
+            ...
+        index.tsx
+        routes.ts
+```
+For the project to build, these files must exist with exact filenames:
+- public/index.html is the page template;
+- src/index.tsx is the TypeScript entry point.
+
+You can delete or rename the other files.
