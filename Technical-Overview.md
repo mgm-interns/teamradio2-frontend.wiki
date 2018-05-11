@@ -1,16 +1,16 @@
 ##  Introduction
 Team Radio is an open source application for sharing and listening music in realtime like a live radio.
-The frontend is using ReactJS, Bootstrap 4, Webpack.
+The frontend is using ReactJS v16, Bootstrap v4, Webpack v4.
 
 ## UI
 UI is based on template [CoreUI-React](https://github.com/mrholek/CoreUI-React/tree/master/React_Starter).
 ![core-ui template](https://camo.githubusercontent.com/5a79024cc11367c4d41200097d85bfd8cf796ccd/68747470733a2f2f67656e6573697375692e636f6d2f696d672f62756e646c65322e706e67)
 ## Authentication
 - OAuth2 (Facebook, Google)
-- JWT
+- OAuth (Backend)
 ## Realtime technology
-- Websocket (Maybe react-websocket)
 - SSE (Server-Sent-Event)
+See in Services/SSE
 ##  Folder Structure
 ```
 team-radio/
@@ -29,14 +29,19 @@ team-radio/
     scss
         …
     src
+        BaseComponents
         Components
             …Common Components
+        Configuration
+            DependencyInjection
+            Redux
+            ServiceWorker
         Containers
             FullLayout
         Models
             User
             Station
-            Setting
+            Song
         Helpers
             …
         Services
@@ -53,21 +58,35 @@ team-radio/
                     Login
                     Register
                     ...
-                Actions
+                Redux
+                  Actions
                     ...
-                Reducers
+                  Constants
+                    ...
+                  Types
+                    ...
+                  Reducers
                     ...
             Station
                 Components
                     ...
-                Actions
+                Redux
+                  Actions
                     ...
-                Reducers
+                  Constants
+                    ...
+                  Types
+                    ...
+                  Reducers
                     ...
         Pages
-            Login
-            Sign up
+            ForgotPassword
+            Help
             Home
+            Login
+            Profile
+            Register
+            ResetPassword
             Station
             ...
         index.tsx
