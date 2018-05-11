@@ -1,6 +1,6 @@
 ##  Introduction
 Team Radio is an open source application for sharing and listening music in realtime like a live radio.
-The frontend is using ReactJS v16, Bootstrap v4, Webpack v4.
+The frontend is using ReactJS v16, Redux, Bootstrap v4, Webpack v4.
 
 ## UI
 UI is based on template [CoreUI-React](https://github.com/mrholek/CoreUI-React/tree/master/React_Starter).
