@@ -7,7 +7,7 @@ UI is based on template [CoreUI-React](https://github.com/mrholek/CoreUI-React/t
 ![core-ui template](https://camo.githubusercontent.com/5a79024cc11367c4d41200097d85bfd8cf796ccd/68747470733a2f2f67656e6573697375692e636f6d2f696d672f62756e646c65322e706e67)
 ## Authentication
 - OAuth2 (Facebook, Google)
-- OAuth (Backend)
+- OAuth ([back-end](https://github.com/mgm-interns/team-radio-services))
 ## Realtime technology
 - SSE (Server-Sent-Event)
 See in Services/SSE
