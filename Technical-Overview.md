@@ -9,8 +9,7 @@ UI is based on template [CoreUI-React](https://github.com/mrholek/CoreUI-React/t
 - OAuth2 (Facebook, Google)
 - OAuth ([back-end](https://github.com/mgm-interns/team-radio-services))
 ## Realtime technology
-- SSE (Server-Sent-Event)
-See in Services/SSE
+- SSE (Server-Sent-Event): See in Services/SSE
 ##  Folder Structure
 ```
 team-radio/
