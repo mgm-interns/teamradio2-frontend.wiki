@@ -103,4 +103,4 @@ You can delete or rename the other files.
 
 In folder Modules, features will be split by 2 big features: User and Station. All feature code will be in Modules.
 
-In folder Pages, each page is just the combination of many modules. It defines position and custom style for module. So it's easy to change structure of a page, you just put a module into the right position.
+In folder Pages, each page is just the combination of many modules. It defines position and custom style for module. So it's easy to change structure of a page, you just need to put a module into the right position.
