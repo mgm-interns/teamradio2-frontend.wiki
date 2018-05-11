@@ -1,5 +1,8 @@
 ##  Introduction
 Team Radio is an open source application for sharing and listening music in realtime like a live radio.
+
+Now we just support Youtube video. All members of team can watch a video at the same time.
+
 The frontend is using ReactJS v16, Redux, Bootstrap v4, Webpack v4.
 
 ## UI
@@ -45,11 +48,12 @@ team-radio/
             …
         Services
             Http
-                User
-                Station
+                UserServices
+                StationServices
                 ...
-            Web Socket
-                Station
+            SSE
+                StationChatSSEService
+                StationPlaylistSSEService
                 ...
         Modules
             User
@@ -96,3 +100,7 @@ For the project to build, these files must exist with exact filenames:
 - src/index.tsx is the TypeScript entry point.
 
 You can delete or rename the other files.
+
+In folder Modules, features will be split by 2 big features: User and Station. All feature code will be in Modules.
+
+In folder Pages, each page is just the combination of many modules. It defines position and custom style for module. So it's easy to change structure of a page, you just put a module into the right position.
